@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Service Chat</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <h1>Customer Service</h1>
+            <button id="reset-btn" class="reset-btn" title="Start new conversation">
+                New Chat
+            </button>
+        </header>
+
+        <div id="messages" class="messages">
+            <div class="message assistant">
+                <div class="message-content">
+                    Hello! I'm your customer service assistant. How can I help you today?
+                </div>
+            </div>
+        </div>
+
+        <div id="typing-indicator" class="typing-indicator hidden">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <form id="chat-form" class="chat-form">
+            <input
+                type="text"
+                id="message-input"
+                placeholder="Type your message..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="send-btn">Send</button>
+        </form>
+    </div>
+
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>
